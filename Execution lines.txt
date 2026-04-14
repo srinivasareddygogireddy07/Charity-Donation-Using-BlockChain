@@ -1,0 +1,3 @@
+First open Terminal type "ganache-cli"
+Now, open new Terminal type "truffle migrate --reset"
+Now, open an another new Terminal and type "cd client" press enter and then type "npm start"
